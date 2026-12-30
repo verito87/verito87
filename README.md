@@ -19,7 +19,7 @@ I write code with an eye on what makes software actually ship: clear requirement
 | Project | What it is | Stack |
 |---|---|---|
 | [esp8266-spider-robot](https://github.com/verito87/esp8266-spider-robot) | 8-servo spider robot you control from your phone over WiFi | ESP8266 · C++ · HTML/JS |
-| [delivery-report-ai](https://github.com/verito87/delivery-report-ai) | Web app that turns rough notes and Jira exports into reports for execs, clients and devs using an LLM | TypeScript · Node.js · LLM API |
+| [delivery-report-ai](https://github.com/verito87/delivery-report-ai) | Web app that turns rough notes and Jira exports into reports for execs, clients and devs using an LLM | Python · FastAPI · LLM API |
  
 ### 💼 Experience highlights
  
@@ -44,4 +44,3 @@ Scrum Foundations · AWS Cloud Quest: Cloud Practitioner
 ### 📫 Contact
  
 [LinkedIn](https://www.linkedin.com/in/veronica-betancourt-vilchez/)
- 
